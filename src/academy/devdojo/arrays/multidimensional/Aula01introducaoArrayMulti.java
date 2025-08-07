@@ -32,5 +32,5 @@ se fosse um array de 2 dimensoes com 3 posiçoes seria assim:
 lembrando que cada posiçao e cada dimensao recebe contagem de divisoes
  começando sempre do zero, como por emxemplo:
  "int[]=0 []=1 *nome qualquer* = new int[2]=[]0+[]1
-[3]=[]0+1+2 []0+1+2 []0+1+2". ()
+[3]=[]0+1+2 []0+1+2 []0+1+2". (teste)
  */
